@@ -1,13 +1,18 @@
 {
   "parts": {
     "it.vedph.geo.asserted-locations": {
-      "thesauriIds": ["geo-location-tags"]
+      "thesauriIds": [
+        "geo-location-tags",
+        "assertion-tags",
+        "doc-reference-types",
+        "doc-reference-tags"
+      ]
     },
     "it.vedph.geo.asserted-toponyms": {
       "thesauriIds": [
         "geo-toponym-tags",
-        "geo-name-tags",
         "geo-name-languages",
+        "geo-name-tags",
         "geo-name-piece-types",
         "assertion-tags",
         "doc-reference-types",
