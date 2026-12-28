@@ -1,8 +1,11 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path="CHANGELOG.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
     <File Path="Pack.bat" />
-    <File Path="Push.bat" />
     <File Path="PushLocal.bat" />
     <File Path="README.md" />
   </Folder>
@@ -10,4 +13,5 @@
   <Project Path="Cadmus.Geo.Parts/Cadmus.Geo.Parts.csproj" />
   <Project Path="Cadmus.Seed.Geo.Parts.Test/Cadmus.Seed.Geo.Parts.Test.csproj" />
   <Project Path="Cadmus.Seed.Geo.Parts/Cadmus.Seed.Geo.Parts.csproj" />
+  <Project Path="CadmusGeoApi/CadmusGeoApi.csproj" />
 </Solution>

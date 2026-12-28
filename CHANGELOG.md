@@ -1,5 +1,13 @@
 # History
 
+## 7.0.1
+
+- 2026-12-28:
+  - moved API in solution. 
+  - updated packages.
+  - unified versions. 
+  - NuGet trusted publishing.
+
 ## 7.0.0
 
 - 2026-11-14: ⚠️ upgraded to .NET 11.
